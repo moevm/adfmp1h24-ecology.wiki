@@ -1,5 +1,9 @@
 # Use Case
 
+## Ссылка на макет
+
+https://drive.google.com/file/d/183qk7d54caXKyUxp-FkkoBkuXrb4s6iQ/view?usp=drive_link
+
 ## Роли пользователей в системе
 ### Пользователь (неавторизованный)
 1. Просмотр глобальной карты.
