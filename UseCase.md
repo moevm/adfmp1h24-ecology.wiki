@@ -2,7 +2,7 @@
 
 ## Ссылка на макет
 
-https://drive.google.com/file/d/183qk7d54caXKyUxp-FkkoBkuXrb4s6iQ/view?usp=drive_link
+https://drive.google.com/file/d/1gfeAiKUqGZftfKWKJgS2NYAWuSkTRlnv/view?usp=drive_link
 
 ## Роли пользователей в системе
 ### Пользователь (неавторизованный)
